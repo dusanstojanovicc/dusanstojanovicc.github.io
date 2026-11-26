@@ -160,7 +160,7 @@ if (page === "home") {
   /* more work horizontal */
   $("#hz-track").innerHTML = PROJECTS.filter(p => p.shotD || p.imgs.length).map((p, n) => `
     <a class="card ${p.sq ? "big" : ""}" href="project.html?p=${p.slug}" data-name="${p.name}">
-      <div class="shot">${img((matchMedia("(max-width:900px)").matches ? p.cover : (p.shotD || p.cover)) || p.imgs[0], p.name, n < 2)}${p.shotM ? `<div class="mob">${img(p.shotM, p.name + " mobile")}</div>` : ""}</div>
+      <div class="shot"><picture><source media="(max-width:900px)" srcset="${p.cover || p.imgs[0]}">${img((p.shotD || p.cover) || p.imgs[0], p.name, n < 2)}</picture>${p.shotM ? `<div class="mob">${img(p.shotM, p.name + " mobile")}</div>` : ""}</div>
       <div class="cap"><h3 class="disp">${p.name}</h3><span class="label">${p.cat} · ${p.year}</span></div>
     </a>`).join("");
 

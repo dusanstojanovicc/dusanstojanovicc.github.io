@@ -1,9 +1,10 @@
 /* Project data — edit freely.
    cover = full-bleed image for the Work slider. imgs = case-study visuals. shotD = live-site capture.
-   Client projects; role = UI/UX Designer & Webflow Developer. */
+   Client projects; role = UI/UX Designer & Developer (Fructal: Webflow). */
 const W = (k, n) => `assets/work/${k}-${n}.avif`;
 const range = (k, n) => Array.from({ length: n }, (_, i) => W(k, i));
-const R = "UI/UX Designer & Webflow Developer";
+const R = "UI/UX Designer & Developer";
+const RW = "UI/UX Designer & Webflow Developer";
 const PROJECTS = [
   { slug: "unival-logistics", name: "Unival Logistics", tag: "High-value global shipping platform", cat: "Logistics · Rebrand & Web", year: "2025",
     role: R, org: "Client work", work: true, cover: "assets/cover/i3.webp",
@@ -11,7 +12,7 @@ const PROJECTS = [
     imgs: range("unival", 7), shotD: "assets/shots/unival-d.jpg", live: "https://unival-logistics.com/",
     overview: "A rebrand, platform migration and full redesign for a B2B shipping platform specialising in high-value goods. The brief was to make a complex logistics offer feel secure, premium and easy to trust at a glance.",
     challenge: "Unival moves jewellery, precious metals, fine art and technology. The website had to communicate security and full-value insurance quickly, while guiding business clients to a quote without friction.",
-    approach: "A calm, image-led interface with strong typographic hierarchy: service and industry pages built around clear paths to a quote, a trust-first homepage and a responsive system designed in Figma and built in Webflow." },
+    approach: "A calm, image-led interface with strong typographic hierarchy: service and industry pages built around clear paths to a quote, a trust-first homepage and a responsive system designed in Figma and developed in code." },
   { slug: "us-first-exchange", name: "US First Exchange", tag: "Online foreign currency exchange platform", cat: "Finance · Website", year: "2025",
     role: R, org: "Client work", work: true, cover: "assets/cover/i9.webp",
     short: "Website for an online foreign currency exchange platform.",
@@ -25,16 +26,16 @@ const PROJECTS = [
     imgs: range("lugtranz", 7), shotD: "", live: "https://lugtranz.com/",
     overview: "A website for an international shipping platform, with a premium, concierge-style tone to match the service.",
     challenge: "Shipping is usually presented in a cold, functional way. The aim was a global service with a more refined, human feel while keeping the key actions obvious.",
-    approach: "Cinematic photography, generous whitespace and a focused structure that moves visitors from the service story to a request. Designed in Figma and developed in Webflow." },
+    approach: "Cinematic photography, generous whitespace and a focused structure that moves visitors from the service story to a request. Designed in Figma and developed in code." },
   { slug: "takween-aldar", name: "Takween Aldar", tag: "Dubai luxury real estate agency", cat: "Real Estate · Website", year: "2026",
     role: R, org: "Client work", work: true, cover: "assets/cover/tak.webp",
     short: "A premium, responsive website for Dubai real estate, from wireframes to high-fidelity UI.",
     imgs: range("takween", 7), shotD: "assets/shots/takween-d.jpg", live: "https://takweenaldar.ae/en",
-    overview: "A premium website for a Dubai real estate brand. My work covered wireframes, high-fidelity UI and the responsive layouts, and the site was built in Webflow.",
+    overview: "A premium website for a Dubai real estate brand. My work covered wireframes, high-fidelity UI and the responsive layouts, and I developed the front end.",
     challenge: "Dubai property is a crowded, image-heavy market. The site had to feel luxurious while making search and listings fast and simple on every device.",
     approach: "Wireframes first to settle structure and flow, then high-fidelity UI with an image-led, restrained visual direction across desktop and mobile." },
   { slug: "fructal", name: "Fructal", tag: "Slovenian food and beverage giant", cat: "Food & Beverage · Website", year: "2026",
-    role: R, org: "Client work", work: true, cover: "assets/cover/fructal.webp",
+    role: RW, org: "Client work", work: true, cover: "assets/cover/fructal.webp",
     short: "Website for a Slovenian food and beverage company rooted in nature and heritage.",
     imgs: [1, 2, 3, 4, 5, 6].map(n => W("fructal", n)), shotD: "", live: "https://www.fructal.si/",
     overview: "A website for a Slovenian food and beverage company, rooted in nature, heritage and everyday taste.",

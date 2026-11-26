@@ -421,3 +421,4 @@ footer{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;paddin
   .sc-shade{background:linear-gradient(180deg,rgba(8,6,4,.45),rgba(8,6,4,.25) 40%,rgba(8,6,4,.6))}
   .sc-title{font-size:17vw}
 }
+.shot picture{display:block;width:100%;height:100%}
