@@ -20,11 +20,10 @@
 <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400&family=Inter+Tight:wght@400;500&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
 <script src="js/data.js"></script>
 <script>window.__pre=PROJECTS.filter(function(p){return p.work}).map(function(p){var i=new Image();i.decoding="async";i.src=p.cover;return i})</script>
-<link rel="stylesheet" href="css/style.css?v=28">
+<link rel="stylesheet" href="css/style.css?v=66">
 </head>
 <body data-page="home">
 <a class="skip" href="#work">Skip to content</a>
-<div class="loader" aria-hidden="true"><span class="label">Dušan Portfolio 2026</span><b id="count">0</b></div>
 <div class="curtain"><span></span></div>
 <div class="cur"></div>
 
@@ -39,45 +38,63 @@
 
 <main>
 <header class="hero" id="top">
-  <div class="pt"><img src="assets/portrait.jpg" alt="Portrait of Dušan" onerror="this.parentElement.classList.add('ph');this.remove()"></div>
-  <h1 class="disp" aria-label="Designing digital experiences that make an impact.">
-    <span class="line"><span>Designing digital</span></span>
-    <span class="line"><span>experiences that</span></span>
-    <span class="line"><span>make an impact.</span></span>
-  </h1>
-  <div class="bot r"><span></span><div class="scroll label"><i></i>Scroll</div></div>
+  <div class="hz-bg"></div>
+
+  <!-- red copy of the words, shifted a few pixels and shown only around the cursor -->
+  <div class="hz-layer hz-spot" aria-hidden="true">
+    <div class="hz-words disp">
+      <span class="line"><span>Design</span></span>
+      <span class="line"><span>&amp; Develop</span></span>
+    </div>
+  </div>
+
+  <div class="hz-layer hz-design">
+    <h1 class="hz-words disp" aria-label="UI/UX designer and developer">
+      <span class="line"><span>Design</span></span>
+      <span class="line"><span>&amp; Develop</span></span>
+    </h1>
+  </div>
+
+  <p class="hz-intro r"><b>UI/UX Designer &amp; Developer.</b> I design and build websites and digital products.</p>
+  <span class="hz-scroll r" aria-hidden="true"></span>
 </header>
 
-<section class="sc" id="work" aria-label="Featured projects">
+<section class="sc" id="work" aria-label="Selected projects">
   <div class="sc-top"><span class="label">Selected work</span></div>
   <div class="sc-prog"><i></i></div>
   <div class="sc-count label" style="color:#b8b3a9"><span id="sc-n">01</span> / <span id="sc-t">04</span></div>
 </section>
 
-<section class="intro">
-  <span class="label">(Intro)</span>
-  <p id="statement">The goal is never to decorate the screen. I design and build digital experiences where strategy, interface and motion work as one, from the first user journey to the final polished detail.</p>
+<section class="intro" id="what">
+  <span class="label">[ What I do ]</span>
+  <div>
+    <p id="statement">Websites and digital products, designed and built for companies that care about every detail.</p>
+    <p class="intro-sub rv">From the first user journey to the final polished interaction, design and development under one roof.</p>
+  </div>
 </section>
 
-
-
-<section class="hz" id="more">
-  <div class="hz-head"><span class="label">More work</span><span class="label" id="hz-n">Keep scrolling →</span></div>
-  <div class="hz-track" id="hz-track"></div>
+<section class="fx-sec" id="featured">
+  <div class="fx-head"><span class="label">[ Case studies ]</span><h2 class="disp split">Featured.</h2></div>
+  <div id="fx-list"></div>
+  <a class="fx-all rv" href="work.html"><span>View all projects</span><i>→</i></a>
 </section>
 
 <section id="about" class="about">
-  <div class="pt mask"><img src="assets/portrait-2.jpg" alt="Dušan at work" onerror="this.parentElement.classList.add('ph');this.remove()"></div>
-  <div>
+  <div class="ab-l">
+    <span class="label">[ About me ]</span>
+    <div class="pt mask"><img src="assets/portrait-2.jpg" alt="Dušan at work" loading="lazy"></div>
+  </div>
+  <div class="ab-r">
     <h2 class="disp split">Design minded.<br>Detail obsessed.</h2>
     <p class="big rv">I'm Dušan, a UI/UX Designer and Developer focused on creating digital experiences that combine thoughtful design, intuitive user experiences and high-quality development.</p>
     <p class="big rv">From early concepts and user journeys to polished interfaces and fully developed websites, I enjoy bringing ideas to life through design and technology.</p>
-    <div class="facts rv"><div><span class="label">Role</span><b>UI/UX Designer &amp; Developer</b></div><div><span class="label">Focus</span><b>Design &amp; front-end development</b></div><div><span class="label">Based in</span><b>Novi Sad, RS</b></div><div><span class="label">Languages</span><b>Serbian &amp; English (fluent) · Spanish (basic)</b></div></div>
+    <div class="facts rv"><div><span class="label">Role</span><b>UI/UX Designer &amp; Developer</b></div><div><span class="label">Based in</span><b>Novi Sad, RS</b></div><div><span class="label">Languages</span><b>Serbian &amp; English (fluent) · Spanish (basic)</b></div><div><span class="label">Focus</span><b>Design &amp; front-end development</b></div></div>
   </div>
 </section>
 
 <section class="exp" id="expertise">
-  <h2 class="disp split">What<br>I do</h2>
+  <span class="label">[ What I do best ]</span>
+  <h2 class="disp split">Design that ships.<br>Code that lasts.</h2>
   <div class="exp-row rv"><span class="label">01</span><h3 class="disp">UI/UX<br>Design</h3><ul><li>User Research</li><li>User Flows</li><li>Wireframing</li><li>Information Architecture</li><li>Interaction Design</li><li>Prototyping</li><li>Responsive UI Design</li><li>Design Systems</li></ul></div>
   <div class="exp-row rv"><span class="label">02</span><h3 class="disp">Web Design &amp;<br>Development</h3><ul><li>Front-end Development</li><li>HTML, CSS &amp; JavaScript</li><li>Website Design</li><li>Responsive Development</li><li>Interactions &amp; Animations</li><li>CMS Integration (Webflow)</li><li>Website Optimization</li></ul></div>
   <div class="exp-row rv"><span class="label">03</span><h3 class="disp">Creative<br>Development</h3><ul><li>Motion Design</li><li>Micro-interactions</li><li>Scroll Animations</li><li>Interactive Experiences</li></ul></div>
@@ -97,18 +114,18 @@
   <div class="ct-grid">
     <div>
       <span class="label"><i class="dot"></i>Available for select projects</span>
-      <h2 class="disp split">Have a good<br>project in mind?</h2>
-      <p class="sub rv">Let's create something meaningful together.</p>
+      <h2 class="disp split">Let's build<br>something together.</h2>
+      <p class="sub rv">Have a good project in mind? Let's create something meaningful.</p>
     </div>
     <div class="ct-right">
-      <a class="cta-lux mag" href="mailto:dstojanovic557@gmail.com"><span class="cta-t">Start a conversation</span><span class="cta-a"><b>↗</b><b>↗</b></span></a>
+      <a class="cta-lux mag" href="mailto:dstojanovic557@gmail.com"><span class="cta-t">Let's talk</span><span class="cta-a"><b>↗</b><b>↗</b></span></a>
       <div class="ct-info rv">
-        <a href="mailto:dstojanovic557@gmail.com"><span class="label">Email</span><b>dstojanovic557@gmail.com</b></a>
-        <a href="tel:+38166451465"><span class="label">Phone</span><b>+381 66 451 465</b></a>
+        <div class="cp"><span class="label">Email</span><b>dstojanovic557@gmail.com</b><button type="button" class="copy" data-copy="dstojanovic557@gmail.com">Copy</button></div>
+        <div class="cp"><span class="label">Phone</span><b>+381 66 451 465</b><button type="button" class="copy" data-copy="+381664451465">Copy</button></div>
       </div>
     </div>
   </div>
-  <div class="ct-marq" aria-hidden="true"><div><span>Let's work together</span><i>✦</i><span>Let's work together</span><i>✦</i><span>Let's work together</span><i>✦</i><span>Let's work together</span><i>✦</i></div></div>
+  <div class="ct-big disp" aria-hidden="true"><span>From first sketch</span><span>to final detail</span></div>
   <footer class="ft">
     <span class="label">© 2026 Dušan Stojanović</span>
     <span class="label ft-c"><i class="dot"></i>Novi Sad, RS</span>
@@ -117,9 +134,14 @@
 </section>
 </main>
 
+<div class="pill" id="pill" aria-label="Quick navigation">
+  <a href="work.html">Work</a><a href="#about">About</a><a href="#contact">Contact</a>
+  <a class="pill-cta" href="mailto:dstojanovic557@gmail.com"><i style="background-image:url(assets/portrait.jpg)"></i>Let's talk</a>
+</div>
+
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
-<script src="js/main.js?v=28"></script>
+<script src="js/main.js?v=66"></script>
 </body>
 </html>
